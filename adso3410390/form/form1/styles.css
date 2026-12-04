@@ -1,0 +1,65 @@
+/*reset basico*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(https://www.gifcen.com/wp-content/uploads/2022/05/black-hole-gif-7.gif);
+}
+.container{
+    
+    padding: 0.5rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px black;
+    border: 5px rgb(243, 245, 245);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    color: rgb(253, 255, 255);
+}
+form h2{
+    font-size: 1.5rem;
+    color: rgb(24, 187, 187);
+    box-shadow: 20px;
+
+}
+.campo{
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    align-items: center;
+    color: aliceblue;
+}
+input{
+    width: 80%;
+    padding: .5rem;
+}
+label{
+    font-size: 1rem;
+    font-weight: 600;
+}
+button{
+    padding: 10px;
+    border-radius: 8px;
+    background: url(https://media.tenor.com/lgUwFn_j0p8AAAAd/galaxy-space.gif);
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+    transition: backgroud-color 0.2s;
+    color: aliceblue;
+}
+button:hover{
+    background-color: aliceblue;
+    color: aliceblue;
+}

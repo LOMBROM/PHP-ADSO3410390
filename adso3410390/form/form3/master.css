@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(10, 10, 10, 0.43);
+    background-image: url("https://wallpaperaccess.com/full/8351171.gif");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 24px;
+    border-radius: 16px;
+    background: url("dfwtrdo-80c5b3ae-615f-4074-9f0e-c772659e4e79.gif");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: 0 10px 25px #000;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+form h1 {
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: 800;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label,
+.grupo-opciones legend {
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.campo input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    border: white;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1.2rem;
+}
+
+.grupo-opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px 0;
+    border: white;
+}
+
+.grupo-opciones legend {
+    padding: 0;
+}
+
+.opcion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 32px;
+    font-size: 1.25rem;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.opcion input {
+    width: 22px;
+    height: 22px;
+    flex: 0 0 22px;
+    accent-color: #78b7ee;
+    cursor: pointer;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    border: white;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 1.35rem;
+    font-weight: 800;
+    cursor: pointer;
+    background-color: rgba(164, 205, 241, 0.319);
+    background-image: url("https://windowsaplicaciones.com/wp-content/uploads/2019/04/Gifs-Animados-en-Windows-10.gif");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform 0.2s, filter 0.2s;
+}
+
+button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 14px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    form h1 {
+        font-size: 2rem;
+    }
+
+    .opcion {
+        font-size: 1.1rem;
+    }
+}

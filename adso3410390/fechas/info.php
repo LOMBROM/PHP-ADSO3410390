@@ -1,0 +1,4 @@
+<?php
+	// comentarios php
+	phpinfo() ;
+?>
